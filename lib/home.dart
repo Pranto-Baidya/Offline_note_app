@@ -13,6 +13,8 @@ import 'package:flutter_switch/flutter_switch.dart';
 import 'package:intl/intl.dart';
 import 'package:provider/provider.dart';
 
+import 'l10n/app_localizations.dart';
+
 
 class Home extends StatefulWidget {
   final Function(bool) onToggle;
